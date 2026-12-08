@@ -1,0 +1,32 @@
+[
+    {
+        "organization_id": "e5306cb5-ceb8-4559-b5b6-b0ab435484cf",
+        "organization_name": "Test-Ali",
+        "ad_account_id": "7cea0400-3719-4de3-a903-db53ba190287",
+        "ad_account_name": "Test 2",
+        "currency": "USD",
+        "timezone": "America/Los_Angeles",
+        "status": "PENDING",
+        "roles": []
+    },
+    {
+        "organization_id": "e5306cb5-ceb8-4559-b5b6-b0ab435484cf",
+        "organization_name": "Test-Ali",
+        "ad_account_id": "8f388a3e-9f65-4f99-8879-15ae62e16b7a",
+        "ad_account_name": "Test-Ali Self Service",
+        "currency": "USD",
+        "timezone": "America/Los_Angeles",
+        "status": "PENDING",
+        "roles": []
+    },
+    {
+        "organization_id": "e5306cb5-ceb8-4559-b5b6-b0ab435484cf",
+        "organization_name": "Test-Ali",
+        "ad_account_id": "f4c9da3a-4be5-4b15-b4bf-e48b5791348e",
+        "ad_account_name": "TesterAcc2",
+        "currency": "USD",
+        "timezone": "America/Los_Angeles",
+        "status": "PENDING",
+        "roles": []
+    }
+]

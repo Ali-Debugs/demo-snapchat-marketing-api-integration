@@ -1,0 +1,68 @@
+[
+    {
+        "ad_account_id": "7cea0400-3719-4de3-a903-db53ba190287",
+        "ad_account_name": "Test 2",
+        "stats": {
+            "request_status": "SUCCESS",
+            "request_id": "37c44427-9ed5-4459-988e-6fd343860df7",
+            "total_stats": [
+                {
+                    "sub_request_status": "SUCCESS",
+                    "total_stat": {
+                        "id": "7cea0400-3719-4de3-a903-db53ba190287",
+                        "type": "AD_ACCOUNT",
+                        "granularity": "TOTAL",
+                        "stats": {
+                            "spend": 0
+                        },
+                        "finalized_data_end_time": "2026-12-08T11:00:00.000Z"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "ad_account_id": "8f388a3e-9f65-4f99-8879-15ae62e16b7a",
+        "ad_account_name": "Test-Ali Self Service",
+        "stats": {
+            "request_status": "SUCCESS",
+            "request_id": "8d7f2a0b-6818-472c-8529-8e863c9e1b5d",
+            "total_stats": [
+                {
+                    "sub_request_status": "SUCCESS",
+                    "total_stat": {
+                        "id": "8f388a3e-9f65-4f99-8879-15ae62e16b7a",
+                        "type": "AD_ACCOUNT",
+                        "granularity": "TOTAL",
+                        "stats": {
+                            "spend": 0
+                        },
+                        "finalized_data_end_time": "2026-12-08T11:00:00.000Z"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "ad_account_id": "f4c9da3a-4be5-4b15-b4bf-e48b5791348e",
+        "ad_account_name": "TesterAcc2",
+        "stats": {
+            "request_status": "SUCCESS",
+            "request_id": "97002bb6-0955-4c60-92af-2812adfb2c42",
+            "total_stats": [
+                {
+                    "sub_request_status": "SUCCESS",
+                    "total_stat": {
+                        "id": "f4c9da3a-4be5-4b15-b4bf-e48b5791348e",
+                        "type": "AD_ACCOUNT",
+                        "granularity": "TOTAL",
+                        "stats": {
+                            "spend": 0
+                        },
+                        "finalized_data_end_time": "2026-12-08T11:00:00.000Z"
+                    }
+                }
+            ]
+        }
+    }
+]

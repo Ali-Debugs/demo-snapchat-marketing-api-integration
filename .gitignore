@@ -1,0 +1,5 @@
+.env
+.oauth_state
+__pycache__/
+.venv/
+snapchat_raw_data/

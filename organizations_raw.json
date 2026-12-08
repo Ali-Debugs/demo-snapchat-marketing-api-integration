@@ -1,0 +1,71 @@
+{
+    "request_status": "SUCCESS",
+    "request_id": "c2155c21-8d54-4606-991a-7ba51d6b3094",
+    "organizations": [
+        {
+            "sub_request_status": "SUCCESS",
+            "organization": {
+                "id": "e5306cb5-ceb8-4559-b5b6-b0ab435484cf",
+                "updated_at": "2026-12-07T11:27:58.226Z",
+                "created_at": "2026-12-07T11:27:48.242Z",
+                "name": "Test-Ali",
+                "country": "US",
+                "currency": "USD",
+                "contact_name": "Test-Ali",
+                "contact_email": "rekoj5myself@gmail.com",
+                "accepted_term_version": "8",
+                "marketing_optin": true,
+                "sms_marketing_optin": true,
+                "contact_phone_optin": true,
+                "type": "ENTERPRISE",
+                "state": "PENDING_VERIFICATION_NON_BLOCKING",
+                "business_type": "UNRECOGNIZED",
+                "roles": [
+                    "admin"
+                ],
+                "ad_accounts": [
+                    {
+                        "id": "7cea0400-3719-4de3-a903-db53ba190287",
+                        "updated_at": "2026-12-08T13:26:33.473Z",
+                        "created_at": "2026-12-08T13:26:33.473Z",
+                        "name": "Test 2",
+                        "type": "PARTNER",
+                        "status": "PENDING",
+                        "currency": "USD",
+                        "timezone": "America/Los_Angeles",
+                        "roles": []
+                    },
+                    {
+                        "id": "8f388a3e-9f65-4f99-8879-15ae62e16b7a",
+                        "updated_at": "2026-12-07T11:27:57.921Z",
+                        "created_at": "2026-12-07T11:27:57.921Z",
+                        "name": "Test-Ali Self Service",
+                        "type": "PARTNER",
+                        "status": "PENDING",
+                        "currency": "USD",
+                        "timezone": "America/Los_Angeles",
+                        "roles": []
+                    },
+                    {
+                        "id": "f4c9da3a-4be5-4b15-b4bf-e48b5791348e",
+                        "updated_at": "2026-12-08T13:29:35.348Z",
+                        "created_at": "2026-12-08T13:29:35.348Z",
+                        "name": "TesterAcc2",
+                        "type": "PARTNER",
+                        "status": "PENDING",
+                        "currency": "USD",
+                        "timezone": "America/Los_Angeles",
+                        "roles": []
+                    }
+                ],
+                "my_display_name": "Test-Ali",
+                "my_invited_email": "rekoj5myself@gmail.com",
+                "my_member_id": "f26835e1-4d95-3235-b7f5-aa73e9aa0fc0",
+                "verification_expires_at": 1797334079270,
+                "verification_email": "r**********f@gmail.com",
+                "createdByCaller": true,
+                "profile_creation_mode": "POPUP"
+            }
+        }
+    ]
+}
